@@ -4,13 +4,13 @@ another topic
 
 100% FluxA true flux compliant library in a very small size. Actions are fire and forget, stores have no setters, you get constants, and Flux's single dispatcher.
 
-Server Side Rendering
+###Server Side Rendering
 lt comes with support for building Isomorphic JavaScript applications right out of the box.
 
-Snapshots
+###Snapshots
 t any point in time you can take a snapshot of the entire application state and then reload it later. This opens the door for easier debugging, hot state reloading, and more.
 
-Terse
+###Terse
 Do away with defining constants, building your own boilerplate dispatchers, and ugly switch statements.
 
 Flexible Feel like ditching singletons, creating instances of each store, and passing them to your view? No problem. 
